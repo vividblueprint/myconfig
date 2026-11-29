@@ -6,7 +6,7 @@ alias localdisk='cd "$LOCALDISK"'
 alias pg_linux='cd "$PLAYGROUND_LINUX"' 
 alias pg_win='cd "$PLAYGROUND_WIN"'
 
-alias mycfg='cd "$MYCONFIG"'
+alias mybash='cd "$MYCONFIG"'
 alias tools_ws='cd "$TOOLS"'
 
 alias git_root='cd "$GIT_ROOT"'

@@ -17,7 +17,9 @@ fi
 
 # ////////////////| source bash |////////////////
 
+source "$MY_CFG_DIR/audio.bash"
 source "$MY_CFG_DIR/bash.bash"
+source "$MY_CFG_DIR/bluetooth.bash"
 source "$MY_CFG_DIR/conda.bash"
 source "$MY_CFG_DIR/cp.bash"
 source "$MY_CFG_DIR/dir.bash"
