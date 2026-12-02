@@ -40,7 +40,7 @@ vroom() {
 }
 
 vdim() {
-    VOLUME=30
+    VOLUME=45
     pactl set-sink-volume @DEFAULT_SINK@ ${VOLUME}%
     pactl set-sink-mute @DEFAULT_SINK@ 0
     echo "🔈 Dim Mode: ${VOLUME}%"
