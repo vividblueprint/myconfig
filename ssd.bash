@@ -29,6 +29,10 @@ alias disk-opt='sudo du -xhd1 /opt | sort -hr'
 alias disk-large='sudo find / -xdev -type f -size +1G -exec du -h {} + 2>/dev/null | sort -hr'
 alias disk-packages="dpkg-query -Wf='\${Installed-Size}\t\${Package}\n' | sort -nr | head -30 | numfmt --field=1 --from-unit=1024 --to=iec"
 
+disk_dir() {
+    du -hd1 "${1:-.}" 2>/dev/null | sort -hr
+}
+
 log_nvme() {
     if [[ "$1" != "0" && "$1" != "1" ]]; then
         echo "Usage: log_nvme {0|1}"

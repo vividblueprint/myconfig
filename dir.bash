@@ -2,12 +2,11 @@
 
 # ////////////////| Directorys |////////////////
 
-alias localdisk='cd "$LOCALDISK"'
-alias pg_linux='cd "$PLAYGROUND_LINUX"' 
-alias pg_win='cd "$PLAYGROUND_WIN"'
+alias disk1='cd "$LOCALDISK1"'
+alias disk2='cd "$LOCALDISK2"'
+alias pg_linux='cd "$PLAYGROUND"'
 
 alias mybash='cd "$MYCONFIG"'
-alias tools_ws='cd "$TOOLS"'
 
 alias git_root='cd "$GIT_ROOT"'
 alias programming_root='cd "$PROGRAMMING_ROOT"'
